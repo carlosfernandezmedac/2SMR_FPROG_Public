@@ -13,14 +13,13 @@ Lenguaje de trabajo: **Java**.
 | Bloque | Temas | Contenido |
 |--------|-------|-----------|
 | [Bloque 1 — Primeros programas en Java](bloque1/README.md) | 1, 2, 3, 4 | Estructura de un programa Java, IDE, `Scanner`, variables, tipos primitivos, constantes, operadores, conversiones de tipo |
-| Bloque 2 — Algoritmos y estructuras de control | 5, 6, 7, 8 | Diseño de algoritmos, arrays y cadenas, estructuras de selección (`if`, `switch`) e iterativas (`while`, `do-while`, `for`) |
+| [Bloque 2 — Algoritmos y estructuras de control](bloque2/README.md) | 5, 6, 7 | Diseño de algoritmos, estructuras de selección (`if`/`else if`, anidación, `switch`) |
 
 ### 2º Trimestre
 
-| Bloque | Temas | Contenido |
-|--------|-------|-----------|
-| Bloque 3 — Programación modular y funciones | 9, 10, 11 | Métodos, paso de parámetros (valor/referencia), sobrecarga, depuración y pruebas |
-| Bloque 4 — Librerías y ficheros | 12, 13, 14, 15 | Librerías propias e import de paquetes, entrada/salida por consola, ficheros de texto, modularización de E/S |
+| Bloque | Temas | RA | Contenido |
+|--------|-------|----|-----------|
+| [Bloque 3 — Repetir: bucles](bloque3/README.md) | 8,9,10 |  `for`, `while`, `do-while`, arrays |
 
 ---
 
